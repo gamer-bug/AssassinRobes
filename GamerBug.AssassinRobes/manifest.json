@@ -1,0 +1,41 @@
+{
+    "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
+    "id": "GamerBug.AssassinRobes",
+    "name": "Assassin Robes",
+    "description": "Replaces the Plague Doctor Suit with Assassin Robes.",
+    "authors": ["Gamer Bug"],
+    "frameworkVersion": "2.33.33",
+    "version": "1.0.0",
+        
+    "contentFolders": ["content"],
+    "options": [
+                {
+                        "group": "color",
+                        "name": "white and red",
+                        "tooltip": "red and white pattern.",
+                        "enabledByDefault": true,
+                        "type": "select",
+                        "contentFolders": ["whiteandred"]
+                }, {
+                        "group": "color",
+                        "name": "black and red",
+                        "tooltip": "black and red.",
+                        "enabledByDefault": false,
+                        "type": "select",
+                        "contentFolders": ["blackandred"]},
+                        {
+                        "group": "assassin logo",
+                        "name": "on",
+                        "tooltip": "assassin logo decal on.",
+                        "enabledByDefault": true,
+                        "type": "select",
+                        "contentFolders": ["decal"]},
+                        {"group": "assassin logo",
+                        "name": "off",
+                        "tooltip": "assassin logo decal on.",
+                        "enabledByDefault": false,
+                        "type": "select",
+                        "contentFolders": ["nodecal"]}
+]
+    
+    }
